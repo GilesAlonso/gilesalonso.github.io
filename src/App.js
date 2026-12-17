@@ -203,7 +203,7 @@ function App() {
           </div>
           <p className="stack-line">
             Python · R · SQL · JavaScript · Google Apps Script · Google Sheets ·
-            AppSheet · Data Studio · Supabase · Flask · Linux
+            AppSheet · Data Studio
           </p>
         </section>
 
